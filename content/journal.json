@@ -28,10 +28,422 @@
   ],
   "stories": [
     {
+      "slug": "does-eating-the-marshmallow-mean-a-child-can-no-longer-grow",
+      "title": "Does Eating the Marshmallow Mean a Child Can No Longer Grow?",
+      "field": "education",
+      "featured": true,
+      "status": "published",
+      "issue": "ISSUE 007 / DECEMBER 2026",
+      "datePublished": "2026-12-03",
+      "image": "photo-1503454537195-1dcabb73ffb9",
+      "alt": "A child exploring outdoors",
+      "body": [],
+      "articleTitle": "Does Eating the Marshmallow Mean a Child Can No Longer Grow?",
+      "subtitle": "A single decision should not determine a person's future. Education means preserving opportunities to try again.",
+      "issueLabel": "ISSUE 007",
+      "defaultLanguage": "ja",
+      "seoTitle": "マシュマロを食べた子は、もう伸びないのか？｜末広尚希",
+      "description": "マシュマロ実験を入口に、失敗後の再挑戦と、人が育つ環境を設計する教育の役割を考える。",
+      "translations": {
+        "ja": [
+          {
+            "type": "lead",
+            "content": [
+              {
+                "text": "マシュマロを食べた子は、もう伸びないのか？"
+              }
+            ]
+          },
+          {
+            "type": "lead",
+            "content": [
+              {
+                "text": "一度の行動で、人の未来を決めない。"
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "content": [
+              {
+                "text": "目の前のマシュマロが教えてくれること。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "子どもの前に一つのマシュマロを置く。少し待てば、もう一つもらえる。いま食べるか、待つか。いわゆるマシュマロ実験である。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "この実験は、幼い頃の自己制御とその後の発達との関係を考えるきっかけになった。しかし、待てたかどうかだけで、その子の将来を判断してよいのだろうか。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "後の研究では、家庭環境や認知能力などを考慮すると、待ち時間と後年の成果との関連が小さくなることも報告されている。また、実験者が約束を守ると信じられるかどうかも、子どもの選択に影響しうる。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "待てなかったという事実と、これからも待てないという予測は、同じではない。",
+                "strong": true
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "content": [
+              {
+                "text": "教育とは、未来を決めることではない。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "私は幼児教育に携わる中で、昨日できなかったことに今日もう一度挑む子どもの姿を大切にしてきた。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "跳び箱を跳べなかった子どもに必要なのは、能力についての結論だろうか。それとも、安心してもう一度挑戦できる機会だろうか。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "失敗をなかったことにする必要はない。失敗の理由を考え、手助けを調整し、次の一歩を支える。その過程にこそ教育の役割があると私は考える。"
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "content": [
+              {
+                "text": "大人が働く職場でも、同じ問いがある。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "新しい仕事を覚えられない。日本語でうまく質問できない。一度の失敗から、その人には適性がないと判断してしまうことがある。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "しかし、教え方や練習の機会、相談できる関係は十分だっただろうか。本人の努力だけでなく、組織の側にも問いを向けたい。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "再挑戦を支えることは、責任や安全の基準を下げることではない。必要な指導と確認を行いながら、学び直せる仕組みをつくることである。"
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "content": [
+              {
+                "text": "人が育つ環境を設計する。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "人は、失敗したときではなく、再挑戦できなくなったときに成長を止める。",
+                "strong": true
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "これは科学的な法則としてではなく、私が教育に携わる上で大切にしたい信念である。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "マシュマロを食べた子にも、次の機会がある。私たち大人の仕事は、その可能性を一度の結果で閉じないことではないだろうか。"
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "content": [
+              {
+                "text": "参考研究"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Watts, Duncan & Quan (2018). Revisiting the Marshmallow Test. Psychological Science. DOI: 10.1177/0956797618761661"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Kidd, Palmeri & Aslin (2013). Rational snacking: Young children’s decision-making on the marshmallow task is moderated by beliefs about environmental reliability. Cognition. DOI: 10.1016/j.cognition.2012.08.004"
+              }
+            ]
+          },
+          {
+            "type": "signature",
+            "content": [
+              {
+                "text": "NAOKI SUEHIRO"
+              }
+            ]
+          },
+          {
+            "type": "signature",
+            "content": [
+              {
+                "text": "末広 尚希"
+              }
+            ]
+          },
+          {
+            "type": "signature",
+            "content": [
+              {
+                "text": "Global Workforce Architect"
+              }
+            ]
+          }
+        ],
+        "en": [
+          {
+            "type": "lead",
+            "content": [
+              {
+                "text": "A single decision should not determine a person's future."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "content": [
+              {
+                "text": "What can a marshmallow teach us?"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "A child is offered one marshmallow. If the child waits, a second one will follow. Eat now or wait? This is the familiar marshmallow test."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "The experiment prompted important questions about early self-control and later development. But should we judge a child's future by whether they waited?"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Later research has reported that associations between waiting time and later outcomes become smaller after accounting for factors such as family background and cognitive ability. Children's beliefs about whether adults will keep their promises can also influence their decisions."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Not waiting once is not the same as being unable to learn to wait.",
+                "strong": true
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "content": [
+              {
+                "text": "Education is not about deciding someone's future."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "In early childhood education, I have valued the moments when children try again at something they could not do yesterday."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "When a child cannot clear a vaulting box, do they need a verdict on their ability, or another opportunity to try with appropriate support?"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "We do not need to ignore failure. We can examine what happened, adjust our support, and help learners take the next step. I believe this is an essential role of education."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "content": [
+              {
+                "text": "The same question applies to adult workplaces."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "A new employee struggles to learn a task or ask a question in Japanese. It can be tempting to interpret one mistake as a lack of aptitude."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "But were the explanations, practice opportunities, and support relationships adequate? We should examine organizational conditions as well as individual effort."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Supporting another attempt does not mean lowering professional or safety standards. It means providing appropriate guidance and verification alongside opportunities to learn again."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "content": [
+              {
+                "text": "Designing environments where people can grow."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "People stop growing not when they fail, but when they lose the chance to try again.",
+                "strong": true
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "I offer this not as a universal scientific law, but as a guiding educational belief."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "A child who eats the marshmallow can have another opportunity. Our responsibility as adults is not to close off that possibility because of one outcome."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "content": [
+              {
+                "text": "Research references"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Watts, Duncan & Quan (2018). Revisiting the Marshmallow Test. Psychological Science. DOI: 10.1177/0956797618761661"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Kidd, Palmeri & Aslin (2013). Rational snacking: Young children’s decision-making on the marshmallow task is moderated by beliefs about environmental reliability. Cognition. DOI: 10.1016/j.cognition.2012.08.004"
+              }
+            ]
+          },
+          {
+            "type": "signature",
+            "content": [
+              {
+                "text": "NAOKI SUEHIRO"
+              }
+            ]
+          },
+          {
+            "type": "signature",
+            "content": [
+              {
+                "text": "Global Workforce Architect"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
       "slug": "can-people-grow-where-they-cannot-ask-questions",
       "title": "Can People Grow in a Workplace Where They Cannot Ask Questions?",
       "field": "global-workforce",
-      "featured": true,
+      "featured": false,
       "status": "published",
       "issue": "ISSUE 006 / NOVEMBER 2026",
       "datePublished": "2026-11-26",
