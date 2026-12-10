@@ -39,7 +39,7 @@
       "issue": "ISSUE 008 / DECEMBER 2026",
       "datePublished": "2026-12-10",
       "articleTitle": "What 42.195 km Taught Me About Resilience",
-      "subtitle": "Life is not only about setting a new personal best. Returning to the starting line matters just as much.",
+      "subtitle": "Resilience is not about never falling. It is about finding the courage to begin again.",
       "issueLabel": "ISSUE 008",
       "defaultLanguage": "ja",
       "seoTitle": "42.195kmが私に教えてくれた、もう一度走り出す強さ。｜末広尚希",
@@ -58,7 +58,7 @@
             "type": "paragraph",
             "content": [
               {
-                "text": "最近、ふと思い出すことがある。東京、ベルリン、ニューヨーク、ボストン、シカゴ、ロンドン。世界六大マラソンを走り終え、Six Star Finisherとなった私が、42.195kmという距離から何を学んだのか。"
+                "text": "マラソンという競技が、私は好きだ。"
               }
             ]
           },
@@ -66,7 +66,31 @@
             "type": "paragraph",
             "content": [
               {
-                "text": "それは、速く走る方法でも、苦しみに耐える方法でもなかったように思う。もう一度、自分を信じるということだった。",
+                "text": "東京、ベルリン、ニューヨーク、ボストン、シカゴ、ロンドン。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "世界6大マラソンを完走し、Six Star Finisherとなった。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "しかし、私がマラソンから学んだ最も大切なことは、完走することでも、速く走ることでもなかった。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "もう一度、走り始めることだった。",
                 "strong": true
               }
             ]
@@ -75,7 +99,7 @@
             "type": "heading",
             "content": [
               {
-                "text": "人生は、思い描いたペースでは進まない。"
+                "text": "人は、いつも強くいられるわけではない。"
               }
             ]
           },
@@ -83,7 +107,7 @@
             "type": "paragraph",
             "content": [
               {
-                "text": "マラソンでは、どれだけ準備をしても、すべてが計画どおりに進むとは限らない。身体が重くなる。足が止まりそうになる。目標としていたタイムから遠ざかっていく。"
+                "text": "どれだけ練習を重ねても、思いどおりに走れない日はある。"
               }
             ]
           },
@@ -91,7 +115,7 @@
             "type": "paragraph",
             "content": [
               {
-                "text": "そんなとき、私たちは選択を迫られる。思い描いていた自分に固執するのか。それとも、今の自分を受け入れ、そこから歩みを続けるのか。"
+                "text": "身体が重い日もあれば、気持ちが前を向かない日もある。"
               }
             ]
           },
@@ -99,7 +123,23 @@
             "type": "paragraph",
             "content": [
               {
-                "text": "人生も、よく似ている。どれだけ努力を積み重ねても、築き上げてきたものを失うことがある。自分の力を信じられなくなることもある。しかし、失ったものの大きさと、自分自身の価値は、決して同じではない。"
+                "text": "立ち止まることもある。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "それでも、またランニングシューズを履く。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "私は、この何気ない行為の中に、人間の本当の強さがあるように思う。"
               }
             ]
           },
@@ -107,7 +147,7 @@
             "type": "heading",
             "content": [
               {
-                "text": "強さとは、止まらないことではない。"
+                "text": "幼児教育とマラソンの共通点。"
               }
             ]
           },
@@ -115,7 +155,7 @@
             "type": "paragraph",
             "content": [
               {
-                "text": "私たちは、強い人を「決して諦めない人」として語ることが多い。しかし、本当の強さとは何だろう。一度も立ち止まらないことだろうか。一度も失敗しないことだろうか。私は、そうは思わない。"
+                "text": "長年、幼児教育に携わってきた私は、子どもたちが何かに挑戦する姿を数多く見てきた。"
               }
             ]
           },
@@ -123,7 +163,7 @@
             "type": "paragraph",
             "content": [
               {
-                "text": "立ち止まり、迷い、時には後退しながらも、再び自分の足で前へ進もうとすること。そこに、人間の強さがあるのではないだろうか。"
+                "text": "跳び箱が跳べなかった子ども。"
               }
             ]
           },
@@ -131,105 +171,248 @@
             "type": "paragraph",
             "content": [
               {
-                "text": "立ち止まったことは、それまで歩んできた距離を消すものではない。マラソンも、人生も。",
+                "text": "悔しさのあまり、もうやらないと言った子ども。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "そんな子どもに、私は問いかけた。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "「もう一回やってみる？」"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "その子は私の目をじっと見つめ、小さくうなずいた。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "そして、再び跳び箱のスタート地点へと向かった。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "教育者として私が大切にしたいのは、跳び箱を跳べたという結果だけではない。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "もう一度、挑戦しようとした、その瞬間である。"
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "content": [
+              {
+                "text": "レジリエンスとは、何か。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "レジリエンスという言葉は、しばしば「折れない心」と表現される。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "しかし私は、決して折れないことが人間の強さだとは考えていない。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "心が折れることもある。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "自信を失うこともある。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "大人であっても、人生の途中で立ち止まることはある。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "大切なのは、その後である。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "そして、もう一度挑戦する力は、本人の意志だけで生まれるとは限らない。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "信頼できる人の存在。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "失敗を受け止めてもらえる環境。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "戻ることが許される場所。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "そうしたものが、人の再挑戦を支えている。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "これは子どもの教育においても、大人の人材育成においても、私が大切にしたい原則である。"
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "content": [
+              {
+                "text": "人生には、何度でもスタート地点がある。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "マラソンには、42.195kmという明確なゴールがある。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "しかし、人生には一つのゴールしかないわけではない。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "何歳からでも、新しいことを学べる。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "何度でも、新しい道を選べる。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "これまでの歩みが思い描いたものと違っていたとしても、次の一歩まで諦める必要はない。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "私自身も、まだその途中にいる。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "成功した回数ではなく、戻ってこられた回数が、その人の未来をつくる。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "私はそう信じている。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "だから今日も、走る。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Come what may, and love it.",
                 "strong": true
-              }
-            ]
-          },
-          {
-            "type": "heading",
-            "content": [
-              {
-                "text": "子どもたちに伝えてきたことを、自分自身にも。"
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "content": [
-              {
-                "text": "私は長年、幼児教育に携わってきた。何かに失敗し、「もうやらない」と言う子どもがいる。その子が、やがて「もう一回やってみる」と言い出す。私は、その瞬間を何よりも大切にしてきた。"
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "content": [
-              {
-                "text": "できたという結果だけではなく、もう一度挑戦しようとする心に、人間の成長の可能性を感じてきたからだ。そして今、思う。子どもたちに伝えてきたその言葉は、大人になった私たち自身にも必要なのではないか。"
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "content": [
-              {
-                "text": "何歳になっても、人は学び直すことができる。何歳になっても、新しい道を選ぶことができる。そして、何歳になっても、もう一度スタートラインに立つことができる。"
-              }
-            ]
-          },
-          {
-            "type": "heading",
-            "content": [
-              {
-                "text": "自己ベストという物差しを超えて。"
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "content": [
-              {
-                "text": "マラソンには、自己ベストという明確な数字がある。しかし、人生の価値は数字だけでは測れない。過去の自分より速く走れなくても、過去の自分より深く物事を理解できることがある。以前より遠くへ進めなくても、以前より誰かに優しくなれることがある。"
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "content": [
-              {
-                "text": "成長とは、必ずしも記録を更新することではない。自分の弱さを受け入れることも、他者の痛みを理解することも、新しい可能性を信じることも、成長なのだと思う。"
-              }
-            ]
-          },
-          {
-            "type": "heading",
-            "content": [
-              {
-                "text": "Come what may, and love it."
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "content": [
-              {
-                "text": "何が起ころうとも、それを愛そう。私が大切にしている言葉だ。人生に起こるすべての出来事を、すぐに肯定できるわけではない。それでも、起きた出来事をいつか自分の人生の意味へと変えていくことはできるかもしれない。"
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "content": [
-              {
-                "text": "42.195kmの先にあるのは、単なるゴールではない。そこには、次のスタートラインがある。人生も、きっとそうなのだ。"
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "content": [
-              {
-                "text": "人生は、自己ベストを更新することだけではない。もう一度スタートラインに立つことにも、同じくらいの価値がある。",
-                "strong": true
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "content": [
-              {
-                "text": "私は、これからも走り続けたい。誰かに勝つためではなく、自分の可能性を信じ続けるために。そして、誰かがもう一度歩き出そうとするとき、その背中をそっと支えられる人間であるために。"
               }
             ]
           },
@@ -238,32 +421,16 @@
             "content": [
               {
                 "text": "NAOKI SUEHIRO"
-              }
-            ]
-          },
-          {
-            "type": "signature",
-            "content": [
-              {
-                "text": "末広 尚希"
-              }
-            ]
-          },
-          {
-            "type": "signature",
-            "content": [
-              {
-                "text": "Global Workforce Architect / Educator / Six Star Finisher"
               }
             ]
           }
         ],
         "en": [
           {
-            "type": "lead",
+            "type": "paragraph",
             "content": [
               {
-                "text": "Life is not only about setting a new personal best. Returning to the starting line matters just as much."
+                "text": "I love running marathons."
               }
             ]
           },
@@ -271,7 +438,7 @@
             "type": "paragraph",
             "content": [
               {
-                "text": "Lately, I have found myself reflecting on a question. Tokyo, Berlin, New York, Boston, Chicago, and London. After completing the six World Marathon Majors and becoming a Six Star Finisher, what did running 42.195 kilometers truly teach me?"
+                "text": "Tokyo, Berlin, New York, Boston, Chicago, and London."
               }
             ]
           },
@@ -279,7 +446,23 @@
             "type": "paragraph",
             "content": [
               {
-                "text": "Perhaps it was not how to run faster or how to endure pain. It was how to believe in myself again.",
+                "text": "I completed the original six World Marathon Majors and became a Six Star Finisher."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Yet the most valuable lesson I learned from running was not about finishing a race or running faster."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "It was about learning to start again.",
                 "strong": true
               }
             ]
@@ -288,7 +471,7 @@
             "type": "heading",
             "content": [
               {
-                "text": "Life Does Not Follow Our Planned Pace"
+                "text": "We Cannot Always Be Strong"
               }
             ]
           },
@@ -296,7 +479,7 @@
             "type": "paragraph",
             "content": [
               {
-                "text": "In a marathon, no matter how carefully we prepare, things do not always go according to plan. Our bodies feel heavy. Our legs begin to slow. The time we had hoped for slips further away."
+                "text": "No matter how well we prepare, some days do not go as planned."
               }
             ]
           },
@@ -304,7 +487,7 @@
             "type": "paragraph",
             "content": [
               {
-                "text": "At such moments, we face a choice. Do we cling to the person we imagined ourselves to be, or accept where we are and continue from there?"
+                "text": "There are days when our bodies feel heavy and days when our minds struggle to move forward."
               }
             ]
           },
@@ -312,7 +495,23 @@
             "type": "paragraph",
             "content": [
               {
-                "text": "Life is much the same. Even after years of effort, we can lose what we have built. We may begin to doubt our own abilities. But the magnitude of what we have lost is not a measure of our worth."
+                "text": "Sometimes, we need to stop."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "And yet, we put on our running shoes again."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "I believe there is something profoundly human in that simple act."
               }
             ]
           },
@@ -320,7 +519,7 @@
             "type": "heading",
             "content": [
               {
-                "text": "Strength Is Not the Absence of Stopping"
+                "text": "What Early Childhood Education and Running Have in Common"
               }
             ]
           },
@@ -328,7 +527,7 @@
             "type": "paragraph",
             "content": [
               {
-                "text": "We often describe strong people as those who never give up. But what is strength? Is it never stopping? Never failing? I do not think so."
+                "text": "Throughout my career in early childhood education, I have witnessed countless moments of children challenging themselves."
               }
             ]
           },
@@ -336,7 +535,7 @@
             "type": "paragraph",
             "content": [
               {
-                "text": "We may stop, hesitate, and sometimes take a step backward, yet still choose to move forward on our own feet. Perhaps that is where human strength lies."
+                "text": "A child fails to jump over a vaulting box."
               }
             ]
           },
@@ -344,105 +543,208 @@
             "type": "paragraph",
             "content": [
               {
-                "text": "Stopping does not erase the distance we have already traveled. In a marathon, or in life.",
+                "text": "Frustrated, the child decides not to try again."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "I ask a simple question:"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "“Would you like to try one more time?”"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "The child looks into my eyes and gives a small nod."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Then, the child returns to the starting point."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "As an educator, what matters to me is not simply whether the child succeeds."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "It is the moment the child decides to try again."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "content": [
+              {
+                "text": "Rethinking Resilience"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Resilience does not mean being unbreakable."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "We can lose confidence."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "We can become discouraged."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Even as adults, we sometimes find ourselves unable to move forward."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "What matters is what happens afterward."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "And the courage to try again does not always come from individual determination alone."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "It can be supported by someone we trust, an environment that accepts setbacks, and a place where we are welcome to return."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "This is a principle I value in childhood education, workforce development, and life itself."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "content": [
+              {
+                "text": "Life Has More Than One Starting Line"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "A marathon has a clearly defined finish line: 42.195 kilometers."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Life, however, has many starting lines."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "We can learn something new at any age."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "We can choose a different direction."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Even when our past has not unfolded as we hoped, we do not have to give up on our next step."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "I am still on that journey myself."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "I believe our future is shaped not only by how many times we succeed, but also by how many times we find the courage to return."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "And that is why I keep running."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Come what may, and love it.",
                 "strong": true
-              }
-            ]
-          },
-          {
-            "type": "heading",
-            "content": [
-              {
-                "text": "The Words We Offer Children Are Also for Ourselves"
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "content": [
-              {
-                "text": "I have worked in early childhood education for many years. A child fails at something and says, 'I won't do it anymore.' Eventually, that same child says, 'I'll try again.' I have always treasured that moment."
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "content": [
-              {
-                "text": "Beyond the achievement itself, I see the possibility of growth in the willingness to try once more. And now I wonder whether the words we have offered children are words we need to hear as adults, too."
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "content": [
-              {
-                "text": "At any age, we can learn again, choose a new path, and return to the starting line."
-              }
-            ]
-          },
-          {
-            "type": "heading",
-            "content": [
-              {
-                "text": "Beyond the Personal Best"
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "content": [
-              {
-                "text": "Marathons offer a clear numerical measure: the personal best. But the value of a life cannot be measured by numbers alone. We may no longer run as fast as we once did, yet understand life more deeply. We may not travel as far, yet become kinder to others."
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "content": [
-              {
-                "text": "Growth is not always about breaking records. Accepting our vulnerabilities, understanding another person's pain, and believing in new possibilities can also be forms of growth."
-              }
-            ]
-          },
-          {
-            "type": "heading",
-            "content": [
-              {
-                "text": "Come What May, and Love It"
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "content": [
-              {
-                "text": "These are words I cherish. They do not mean that we must immediately embrace everything that happens to us. But perhaps, in time, we can find meaning in what has happened."
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "content": [
-              {
-                "text": "At the end of 42.195 kilometers lies more than a finish line. There is another starting line. Perhaps life is the same."
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "content": [
-              {
-                "text": "Life is not only about setting a new personal best. Returning to the starting line matters just as much.",
-                "strong": true
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "content": [
-              {
-                "text": "I want to keep running. Not to defeat anyone, but to continue believing in my own possibilities. And to become someone who can gently support others when they decide to take their next step."
               }
             ]
           },
@@ -451,14 +753,6 @@
             "content": [
               {
                 "text": "NAOKI SUEHIRO"
-              }
-            ]
-          },
-          {
-            "type": "signature",
-            "content": [
-              {
-                "text": "Global Workforce Architect / Educator / Six Star Finisher"
               }
             ]
           }
