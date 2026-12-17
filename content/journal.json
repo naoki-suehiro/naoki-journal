@@ -28,6 +28,562 @@
   ],
   "stories": [
     {
+      "slug": "question-our-own-assumptions",
+      "title": "To Understand the World Is to Question Our Own Assumptions.",
+      "field": "japan-asia",
+      "status": "published",
+      "image": "issue-009.jpg",
+      "alt": "AI-generated editorial illustration of the Okinawa coastline, a Taiwan street and anonymous people in cultural exchange; ISSUE 009",
+      "body": [],
+      "featured": true,
+      "issue": "ISSUE 009 / DECEMBER 2026",
+      "datePublished": "2026-12-17",
+      "articleTitle": "To Understand the World Is to Question Our Own Assumptions.",
+      "subtitle": "Understanding others begins with questioning ourselves.",
+      "issueLabel": "ISSUE 009",
+      "defaultLanguage": "ja",
+      "seoTitle": "世界を知ることは、自分の当たり前を疑うこと。｜末広尚希",
+      "description": "台湾での国際交流をきっかけに、異文化理解と教育、外国人材育成、沖縄とアジアをつなぐ仕事について考える。",
+      "translations": {
+        "ja": [
+          {
+            "type": "lead",
+            "content": [
+              {
+                "text": "世界を知ることは、自分の当たり前を疑うこと。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "最近、ふと思うんですよね。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "私たちは異文化を理解しようとするとき、相手の国の言葉や習慣、価値観を学ぼうとする。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "もちろん、それは大切なことです。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "しかし、本当に難しいのは、自分自身が当たり前だと思ってきたことを、一度疑ってみることなのかもしれません。"
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "content": [
+              {
+                "text": "01｜自分の常識は、世界の常識ではない。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "今、娘が台湾の高校生の家庭にホームステイをしながら、現地の学校に通っています。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "日本とは異なる食事、生活習慣、学校文化。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "教科書だけでは学ぶことのできない世界が、そこにはあります。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "異文化の中で生活するということは、単に新しい知識を得ることではありません。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "これまで自分が当たり前だと思っていた世界が、数ある世界の一つにすぎなかったと気づくことでもあるのです。"
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "content": [
+              {
+                "text": "02｜外国人を教育するということ。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "私は幼児教育に長く携わり、現在は日本語教育や外国人材の育成についても研究しています。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "外国人を受け入れる日本の職場では、日本語や日本の文化、仕事のルールを理解してもらうことが求められます。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "しかし、私はそこにもう一つの問いを加えたい。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "受け入れる私たち自身も、相手から学ぶ準備ができているだろうか。",
+                "strong": true
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "なぜ、日本ではこうするのか。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "なぜ、このルールが存在するのか。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "それは本当に必要なのか。それとも、単に昔から続いているだけなのか。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "外国人材を迎えることは、組織そのものを見つめ直す機会でもあります。"
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "content": [
+              {
+                "text": "03｜教育とは、互いに変わること。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "幼児教育でも、日本語教育でも、私は同じことを感じています。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "優れた教育者とは、相手を変えることだけに力を注ぐ人ではなく、相手との出会いによって、自分自身も変わることのできる人ではないでしょうか。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "国籍や年齢、言語が異なるからこそ、これまで見えなかったものが見えてくる。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "違いは、解消すべき問題であるとは限りません。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "新しい可能性を生み出す資源にもなるのです。"
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "content": [
+              {
+                "text": "04｜沖縄から、アジアへ。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "沖縄とアジアをつなぐ仕事を、これからの私の人生の一つの柱にしたいと考えています。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "それは、単に国境を越えて人材を移動させる仕事ではありません。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "異なる文化を持つ人々が、互いの経験や価値観から学び、ともに成長できる環境を設計する仕事です。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "世界を知ることは、自分を知り直すこと。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "そして、異文化を理解することは、自分自身が変わる可能性を受け入れることなのだと思います。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Understanding others begins with questioning ourselves.",
+                "strong": true
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "他者を理解することは、自分自身を問い直すことから始まる。"
+              }
+            ]
+          },
+          {
+            "type": "signature",
+            "content": [
+              {
+                "text": "NAOKI SUEHIRO"
+              }
+            ]
+          }
+        ],
+        "en": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "When we try to understand another culture, we often begin by learning its language, customs, and values."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Of course, these things matter."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "But perhaps the greatest challenge is learning to question what we ourselves have always taken for granted."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "content": [
+              {
+                "text": "01｜Our assumptions are not universal."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "My daughter is currently participating in a school exchange program in Taiwan, staying with a local family and attending a Taiwanese high school."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Different meals. Different routines. Different school cultures."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "There is a world of learning beyond textbooks."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Living in another culture is not simply about acquiring new knowledge. It is also about discovering that the world we have always known is only one of many possible ways of living."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "content": [
+              {
+                "text": "02｜Educating international workers."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Having spent many years in early childhood education, I am now exploring Japanese language education and international workforce development."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "In Japanese workplaces, international workers are often expected to learn the language, culture, and rules of the workplace."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "But I would like to ask another question."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Are we, as the people welcoming them, also prepared to learn from them?",
+                "strong": true
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Why do we do things this way?"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Why does this rule exist?"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Is it truly necessary, or has it simply been passed down over time?"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Welcoming international workers is also an opportunity for organizations to rethink themselves."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "content": [
+              {
+                "text": "03｜Education means changing together."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Whether in early childhood education or Japanese language education, I keep arriving at the same conclusion."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Perhaps a great educator is not simply someone who changes others, but someone who is willing to be changed through encounters with others."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Differences in nationality, age, and language can reveal possibilities we have never considered before."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Differences are not always problems to be solved."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "They can also be resources for growth."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "content": [
+              {
+                "text": "04｜From Okinawa to Asia."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "I want to make connecting Okinawa and Asia one of the central commitments of my life."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "This is not simply about moving workers across borders."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "It is about designing environments where people from different cultures can learn from one another and grow together."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "To understand the world is to rediscover ourselves."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "And to understand another culture is to accept the possibility that we, too, can change."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Understanding others begins with questioning ourselves.",
+                "strong": true
+              }
+            ]
+          },
+          {
+            "type": "signature",
+            "content": [
+              {
+                "text": "NAOKI SUEHIRO"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
       "slug": "marathon-and-resilience",
       "title": "What 42.195 km Taught Me About Resilience",
       "field": "life-resilience",
@@ -35,7 +591,7 @@
       "image": "issue-008-face-visible.jpg",
       "alt": "Four photographs of Naoki Suehiro running a marathon, holding his Six Star Finisher medal, passing the Brandenburg Gate in Berlin, and celebrating at the Gold Coast Marathon with the Japanese flag",
       "body": [],
-      "featured": true,
+      "featured": false,
       "issue": "ISSUE 008 / DECEMBER 2026",
       "datePublished": "2026-12-10",
       "articleTitle": "What 42.195 km Taught Me About Resilience",
