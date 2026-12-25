@@ -28,6 +28,628 @@
   ],
   "stories": [
     {
+      "slug": "why-learning-matters",
+      "title": "Children Deserve Adults Who Can Show Them Why Learning Matters.",
+      "field": "education",
+      "status": "published",
+      "image": "issue-010.jpg",
+      "alt": "Monochrome editorial cover featuring a graphite portrait of Naoki Suehiro, adapted from his supplied artwork; ISSUE 010",
+      "body": [],
+      "featured": true,
+      "issue": "ISSUE 010 / DECEMBER 2026",
+      "datePublished": "2026-12-25",
+      "articleTitle": "Children Deserve Adults Who Can Show Them Why Learning Matters.",
+      "subtitle": "The best way to inspire children to learn is to never stop learning ourselves.",
+      "issueLabel": "ISSUE 010",
+      "defaultLanguage": "ja",
+      "seoTitle": "子どもたちに、学ぶ理由を語れる大人でありたい。｜末広尚希",
+      "description": "子どもたちが学ぶ理由を見つけるために、夢を持ち、失敗を語り、自ら学び続ける大人の役割を考える。",
+      "translations": {
+        "ja": [
+          {
+            "type": "lead",
+            "content": [
+              {
+                "text": "子どもたちに、学ぶ理由を語れる大人でありたい。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "最近、ふと思うんですよね。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "もし子どもの頃の私が、今の私に出会っていたら、どんな人生を歩んでいただろうか。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "もっと早く夢を持てたかもしれない。\nもっと勉強したいと思えたかもしれない。\n失敗することを、もっと恐れずにいられたかもしれない。"
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "content": [
+              {
+                "text": "01｜なぜ、勉強するのか。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "子どもたちは、学校で多くのことを学ぶ。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "しかし、なぜ学ぶのかという問いに、自分なりの答えを持てている子どもは、どれほどいるのだろうか。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "良い成績を取るため。\n良い学校に進学するため。\n良い仕事に就くため。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "それらも、学ぶ理由の一つだろう。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "しかし、学ぶことの本当の魅力は、今まで見えなかった世界が見えるようになり、自分の人生の選択肢が広がっていくことにあると、私は思う。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "学びとは、自分の未来を自分で選ぶ力を育てることだ。",
+                "strong": true
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "content": [
+              {
+                "text": "02｜大人は、学び続けているだろうか。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "私は49歳になった今も、英語を学び、空手を学び、教育について研究している。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "新しい資格にも挑戦している。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "思いどおりの結果が出ないこともある。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "悔しい思いをすることもある。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "それでも、新しいことを知る喜びは、年齢を重ねるほど深くなっているように感じる。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "子どもたちに学ぶことの大切さを伝えるなら、まず私たち大人自身が、学ぶことを楽しんでいる姿を見せる必要があるのではないだろうか。"
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "content": [
+              {
+                "text": "03｜目標は、誰かに認められるためにあるのではない。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "学校には、成績や評価がある。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "社会にも、肩書や成功を測るさまざまな尺度がある。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "しかし、他者からの評価だけを追い続けていると、自分が本当に望んでいるものを見失うことがある。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "目標とは、本来、自分の人生を豊かにするためにあるものだ。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "昨日できなかったことが、今日できるようになる。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "昨日知らなかったことを、今日知ることができる。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "その小さな変化こそが、学びの原点なのかもしれない。"
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "content": [
+              {
+                "text": "04｜夢を語れる大人でありたい。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "子どもたちのそばに、夢を持って生きる大人がいること。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "成功だけではなく、失敗も語れる大人がいること。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "自分の強さも弱さも知りながら、それでも挑戦を続ける大人がいること。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "そんな大人との出会いが、子どもの未来を変えることもあると、私は信じている。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "教育者である前に、一人の学習者として。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "父親である前に、一人の夢を追いかける人間として。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "私はこれからも、学び続けたい。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "子どもたちに、人生にはまだ知らない世界がたくさんあるのだと、伝えられる大人でありたいから。",
+                "strong": true
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "The best way to inspire children to learn is to never stop learning ourselves.",
+                "strong": true
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "子どもたちに学ぶ喜びを伝える最良の方法は、私たち自身が学ぶことをやめないことだ。"
+              }
+            ]
+          },
+          {
+            "type": "signature",
+            "content": [
+              {
+                "text": "NAOKI SUEHIRO"
+              }
+            ]
+          }
+        ],
+        "en": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Sometimes, I find myself wondering:"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "What kind of life might I have lived if I had met the person I am today when I was a child?"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Perhaps I would have discovered my dreams earlier.\nPerhaps I would have wanted to study more.\nPerhaps I would have been less afraid of failure."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "content": [
+              {
+                "text": "01｜Why do we learn?"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Children learn many things at school."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "But how many of them have discovered their own answer to the question of why they learn?"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "To earn good grades.\nTo enter a good university.\nTo find a good job."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "These are all valid reasons."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Yet I believe the greatest beauty of learning lies in discovering worlds we could not see before and expanding the possibilities of our own lives."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Learning is about developing the ability to choose our own future.",
+                "strong": true
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "content": [
+              {
+                "text": "02｜Are we still learning as adults?"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "At the age of 49, I continue to study English, practice karate, and explore education."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "I continue to pursue new qualifications."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Things do not always go as planned."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Sometimes, I experience disappointment."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Yet the joy of discovering something new seems to grow deeper with age."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "If we want children to understand the value of learning, perhaps we must first show them what it looks like when adults genuinely enjoy learning."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "content": [
+              {
+                "text": "03｜Goals are not about earning recognition."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Schools have grades and assessments."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Society has titles and countless ways of measuring success."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "But when we pursue only the approval of others, we may lose sight of what we truly want."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Goals should exist to enrich our own lives."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Doing something today that we could not do yesterday."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Discovering something today that we did not know yesterday."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Perhaps these small transformations are the very essence of learning."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "content": [
+              {
+                "text": "04｜I want to be an adult who still dreams."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Children need adults who live with dreams."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Adults who can speak honestly about their failures as well as their successes."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Adults who understand their strengths and weaknesses, yet continue to challenge themselves."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "I believe that meeting such an adult can change a child's future."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Before being an educator, I am a learner."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Beyond being a father, I am a person still pursuing his dreams."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "And I intend to keep learning."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Because I want to be an adult who can show children how much of life is still waiting to be discovered.",
+                "strong": true
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "The best way to inspire children to learn is to never stop learning ourselves.",
+                "strong": true
+              }
+            ]
+          },
+          {
+            "type": "signature",
+            "content": [
+              {
+                "text": "NAOKI SUEHIRO"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
       "slug": "question-our-own-assumptions",
       "title": "To Understand the World Is to Question Our Own Assumptions.",
       "field": "japan-asia",
@@ -35,7 +657,7 @@
       "image": "issue-009.jpg",
       "alt": "AI-generated editorial illustration of the Okinawa coastline, a Taiwan street and anonymous people in cultural exchange; ISSUE 009",
       "body": [],
-      "featured": true,
+      "featured": false,
       "issue": "ISSUE 009 / DECEMBER 2026",
       "datePublished": "2026-12-17",
       "articleTitle": "To Understand the World Is to Question Our Own Assumptions.",
