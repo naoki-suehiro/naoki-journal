@@ -28,6 +28,330 @@
   ],
   "stories": [
     {
+      "slug": "the-future-opens-through-action",
+      "title": "The Future Opens Through Action.",
+      "field": "life-resilience",
+      "status": "published",
+      "image": "issue-011.png",
+      "alt": "Editorial illustration of a solitary walker approaching sunrise on an Okinawan coastal path; ISSUE 011",
+      "body": [],
+      "featured": true,
+      "issue": "ISSUE 011 / JANUARY 2027",
+      "datePublished": "2027-01-01",
+      "articleTitle": "The Future Opens Through Action.",
+      "subtitle": "A New Year’s reflection on choosing our next step.",
+      "issueLabel": "ISSUE 011",
+      "defaultLanguage": "ja",
+      "seoTitle": "未来は、自分の行動で開いていく。｜末広尚希",
+      "description": "学びと鍛錬を重ね、沖縄から日本とASEANをつなぐ。次の一歩を自分で選ぶ、元旦のメッセージ。",
+      "translations": {
+        "ja": [
+          {
+            "type": "lead",
+            "content": [
+              {
+                "text": "未来は、自分の行動で開いていく。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "新年を迎え、ふと思うんですよね。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "人生は、何が起きるかを選べないこともある。でも、起きたことにどう向き合い、次の一歩をどう踏み出すかは、自分で選ぶことができる。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "2027年、私は自己研鑽と自己鍛錬を、圧倒的な行動力で積み重ねていきたい。"
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "content": [
+              {
+                "text": "01｜自分を磨き続ける。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "英語、空手、ランニング、そして教育の研究。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "年齢を重ねても、新しいことを学び、昨日の自分にはできなかったことに挑戦する。その積み重ねによって、人生の可能性は広がっていくと思う。"
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "content": [
+              {
+                "text": "02｜人の可能性をひらく。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "これまで携わってきた幼児教育から、これから取り組む外国人材の教育、人材育成へ。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "フィールドが変わっても、私が大切にしたいことは変わらない。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "一人ひとりが自分の力を信じ、安心して挑戦できる環境をつくること。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "沖縄から日本とASEANをつなぎ、国や言葉の違いを越えて、人が育つ仕組みをつくっていきたい。"
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "content": [
+              {
+                "text": "03｜人生を冒険する。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "失敗することも、思い描いた通りに進まないこともある。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "それでも、その経験を次の成長につなげることができるなら、人生にはまだまだ面白いことが待っている。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Come what may, and love it.",
+                "strong": true
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "何が起きても、それを愛そう。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "2027年も、新しい世界へ。\\n自分の人生を、自分の足で歩いていこう。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Life is an adventure playground.",
+                "strong": true
+              }
+            ]
+          },
+          {
+            "type": "signature",
+            "content": [
+              {
+                "text": "NAOKI SUEHIRO"
+              }
+            ]
+          }
+        ],
+        "en": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "As a new year begins, I find myself reflecting on a simple truth."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "We cannot always choose what happens in life. But we can choose how we respond and how we take our next step."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "In 2027, I want to pursue self-improvement and self-discipline through purposeful, consistent action."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "content": [
+              {
+                "text": "01｜Never stop growing."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "English, karate, running, and educational research."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "No matter our age, learning something new and challenging ourselves to do what we could not do yesterday can expand the possibilities of our lives."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "content": [
+              {
+                "text": "02｜Unlock human potential."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "From early childhood education to the education and development of international talent, my field of work may change, but my purpose remains the same."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "I want to create environments where people can believe in their abilities and feel safe enough to challenge themselves."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "From Okinawa, I hope to build bridges between Japan and ASEAN, creating systems that help people grow across borders and languages."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "content": [
+              {
+                "text": "03｜Embrace the adventure."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "We will face setbacks. Life will not always unfold as we imagine."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "But if we can turn those experiences into opportunities for growth, there is still so much to discover."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Come what may, and love it.",
+                "strong": true
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "In 2027, let us step into new worlds and walk our own paths."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Life is an adventure playground.",
+                "strong": true
+              }
+            ]
+          },
+          {
+            "type": "signature",
+            "content": [
+              {
+                "text": "NAOKI SUEHIRO"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
       "slug": "why-learning-matters",
       "title": "Children Deserve Adults Who Can Show Them Why Learning Matters.",
       "field": "education",
@@ -35,7 +359,7 @@
       "image": "issue-010.jpg",
       "alt": "Monochrome editorial cover featuring a graphite portrait of Naoki Suehiro, adapted from his supplied artwork; ISSUE 010",
       "body": [],
-      "featured": true,
+      "featured": false,
       "issue": "ISSUE 010 / DECEMBER 2026",
       "datePublished": "2026-12-25",
       "articleTitle": "Children Deserve Adults Who Can Show Them Why Learning Matters.",
