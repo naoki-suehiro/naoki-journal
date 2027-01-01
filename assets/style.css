@@ -30,3 +30,12 @@
   object-position: left top;
   filter: none;
 }
+
+/* Credited editorial photos retain the original composition in articles. */
+.story-image img.credited-photo,
+.featured-image img.credited-photo { object-position: center 64%; }
+.photo-credit { color: var(--muted); font: 11px/1.5 var(--sans); letter-spacing: .06em; margin: 8px 0 12px; }
+.article-page .article-image.credited-cover { width: min(100%, 560px); aspect-ratio: auto; margin: 36px auto 64px; }
+.article-page .credited-cover img { height: auto; width: 100%; object-fit: contain; }
+.credited-cover .photo-credit { margin: 8px 0 0; text-align: right; }
+@media (max-width: 700px) { .article-page .article-image.credited-cover { margin: 28px auto 40px; } }

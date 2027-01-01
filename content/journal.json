@@ -32,8 +32,8 @@
       "title": "The Future Opens Through Action.",
       "field": "life-resilience",
       "status": "published",
-      "image": "issue-011.jpg",
-      "alt": "Editorial illustration of a solitary walker approaching sunrise on an Okinawan coastal path; ISSUE 011",
+      "image": "issue-011-water.jpg",
+      "alt": "An open hand reaching into clear flowing water over rocks",
       "body": [],
       "featured": true,
       "issue": "ISSUE 011 / JANUARY 2027",
@@ -357,7 +357,10 @@
             ]
           }
         ]
-      }
+      },
+      "photoCredit": "Photo courtesy of NAOKI SUEHIRO",
+      "imageWidth": 1152,
+      "imageHeight": 1536
     },
     {
       "slug": "why-learning-matters",

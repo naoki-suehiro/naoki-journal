@@ -63,14 +63,26 @@ def photo(story, width=1200, *, absolute=False):
 def img(story, featured=False):
     if story['image'].endswith('.jpg'):
         priority = 'fetchpriority=high' if featured else 'loading=lazy'
-        return (f'<img class="issue-photo" src="{e(photo(story))}" alt="{e(story["alt"])}" '
-                f'width="{1122 if story["image"] == "issue-007.jpg" else 1536}" height="{1402 if story["image"] == "issue-007.jpg" else 1024}" {priority} decoding="async">')
+        width = story.get('imageWidth', 1122 if story["image"] == "issue-007.jpg" else 1536)
+        height = story.get('imageHeight', 1402 if story["image"] == "issue-007.jpg" else 1024)
+        image_class = 'issue-photo credited-photo' if story.get('photoCredit') else 'issue-photo'
+        return (f'<img class="{image_class}" src="{e(photo(story))}" alt="{e(story["alt"])}" '
+                f'width="{width}" height="{height}" {priority} decoding="async">')
     sizes = '(max-width: 700px) 100vw, 58vw' if featured else '(max-width: 700px) 45vw, (max-width: 1100px) 45vw, 23vw'
     return f'<img src="{e(photo(story))}" srcset="{e(photo(story,480))} 480w, {e(photo(story,960))} 960w, {e(photo(story,1600))} 1600w" sizes="{sizes}" alt="{e(story["alt"])}" width="1600" height="1100" {"fetchpriority=high" if featured else "loading=lazy"} decoding="async">'
 
+def photo_credit(story, tag='p'):
+    credit = story.get('photoCredit')
+    return f'<{tag} class="photo-credit" lang="en">{e(credit)}</{tag}>' if credit else ''
+
+def article_cover(story):
+    if story.get('photoCredit'):
+        return f'<figure class="article-image credited-cover" lang="en">{img(story, True)}{photo_credit(story, "figcaption")}</figure>'
+    return f'<div class="article-image" lang="en">{img(story, True)}</div>'
+
 def card(story):
     link = base_path + '/stories/' + story['slug'] + '/'
-    return f'<article class="story"><a class="story-image" href="{link}" aria-label="{e(story["title"])}">{img(story)}</a><p class="category">{e(fields[story["field"]]["name"])}</p><h3><a href="{link}">{e(story["title"])}</a></h3><p class="story-status">{"FORTHCOMING" if story["status"] == "forthcoming" else "BY NAOKI SUEHIRO"}</p></article>'
+    return f'<article class="story"><a class="story-image" href="{link}" aria-label="{e(story["title"])}">{img(story)}</a>{photo_credit(story)}<p class="category">{e(fields[story["field"]]["name"])}</p><h3><a href="{link}">{e(story["title"])}</a></h3><p class="story-status">{"FORTHCOMING" if story["status"] == "forthcoming" else "BY NAOKI SUEHIRO"}</p></article>'
 
 def render_blocks(blocks):
     rendered = []
@@ -111,7 +123,7 @@ def bilingual_article(story):
 <span aria-hidden="true">｜</span>
 <button type="button" id="language-en" lang="en" aria-pressed="false" aria-controls="article-en" data-language="en">ENGLISH</button>
 </div>
-<div class="article-image" lang="en">{img(story,True)}</div>
+{article_cover(story)}
 {''.join(bodies)}
 <aside class="article-author"><p>末広尚希 / Naoki Suehiro</p><p>教育、組織、国境を越える仕事について、考え続ける。</p><a class="text-link" href="https://naokisuehiro.com/">著者の公式サイト</a><a class="text-link" href="https://naokisuehiro.com/contact">講演・取材・教育・組織のご相談</a></aside>
 <a class="text-link article-back" lang="en" href="{base_path}/">← BACK TO THE JOURNAL</a>
@@ -179,7 +191,7 @@ content = f'''
 <h1 id="journal-title">NAOKI JOURNAL</h1>
 <div class="hero-bottom"><p class="hero-description">Thoughts on Education, Work,<br>Life, and the World.</p><p class="hero-copy">Experience becomes philosophy<br>when we give it words.</p></div>
 </section>
-<section class="featured wrap" aria-labelledby="featured-title"><a class="featured-image" href="{base_path}/stories/{featured['slug']}/" aria-label="{e(featured_label)}">{img(featured,True)}</a><div class="featured-content"><p class="eyebrow issue">{e(featured['issue'])}</p><div><p class="category">{e(fields[featured["field"]]["name"])}</p><h2 id="featured-title"><a href="{base_path}/stories/{featured['slug']}/">{e(featured['title'])}</a></h2><p class="byline">BY NAOKI SUEHIRO</p></div><a class="text-link" href="{base_path}/stories/{featured['slug']}/">{featured_action} <span aria-hidden="true">↗</span></a></div></section>
+<section class="featured wrap" aria-labelledby="featured-title"><a class="featured-image" href="{base_path}/stories/{featured['slug']}/" aria-label="{e(featured_label)}">{img(featured,True)}</a><div class="featured-content"><p class="eyebrow issue">{e(featured['issue'])}</p><div><p class="category">{e(fields[featured["field"]]["name"])}</p><h2 id="featured-title"><a href="{base_path}/stories/{featured['slug']}/">{e(featured['title'])}</a></h2><p class="byline">BY NAOKI SUEHIRO</p>{photo_credit(featured)}</div><a class="text-link" href="{base_path}/stories/{featured['slug']}/">{featured_action} <span aria-hidden="true">↗</span></a></div></section>
 <section class="section wrap" id="stories" aria-labelledby="stories-title"><div class="section-heading"><h2 class="section-label" id="stories-title">STORIES</h2></div><div class="story-grid">{latest}</div></section>
 <section class="section fields wrap" id="fields" aria-labelledby="fields-title"><div class="section-heading"><h2 class="section-label" id="fields-title">EXPLORE BY FIELD</h2><p>Four fields. One unfolding perspective.</p></div>{field_links}</section>
 <section class="statement" aria-labelledby="statement-title"><div class="wrap statement-inner"><p class="section-label">THE JOURNAL STATEMENT</p><div><h2 id="statement-title">We live first.<br>Then we find the words.</h2><p>Experience becomes a question.<br>A question becomes an idea.<br>And sometimes, an idea becomes a philosophy.</p><p class="closing">NAOKI JOURNAL exists to preserve that journey.</p></div></div></section>
