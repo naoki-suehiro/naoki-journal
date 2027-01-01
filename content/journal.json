@@ -32,7 +32,7 @@
       "title": "The Future Opens Through Action.",
       "field": "life-resilience",
       "status": "published",
-      "image": "issue-011.png",
+      "image": "issue-011.jpg",
       "alt": "Editorial illustration of a solitary walker approaching sunrise on an Okinawan coastal path; ISSUE 011",
       "body": [],
       "featured": true,
@@ -187,7 +187,15 @@
             "type": "paragraph",
             "content": [
               {
-                "text": "2027年も、新しい世界へ。\\n自分の人生を、自分の足で歩いていこう。"
+                "text": "2027年も、新しい世界へ。"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "自分の人生を、自分の足で歩いていこう。"
               }
             ]
           },
